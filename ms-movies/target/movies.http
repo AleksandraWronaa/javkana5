@@ -1,0 +1,21 @@
+### GET request to example server
+GET https://examples.http-client.intellij.net/get
+    ?generated-in=IntelliJ IDEA
+
+###get movie by id
+GET http://localhost:8080/webapi/movies/8
+
+###get movies directed by
+GET http://localhost:8080/webapi/directors/1/movies
+
+###create new movie
+POST http://localhost:8070/webapi/movies
+Content-Type: application/json
+Authorization: Basic user1 user1
+
+{
+  "title": "ABDCD",
+  "poster": "https://www.kinoteka.pl/img/logo.png",
+  "rating": 4.5,
+  "directorId": 3
+}
